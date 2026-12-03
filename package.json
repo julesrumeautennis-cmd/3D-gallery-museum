@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "playwright-core": "^1.65.2",
+    "three": "^0.170.0"
+  },
+  "name": "3d-gallery-museum",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "bundle": "esbuild src/viewer.js --bundle --minify --outfile=build/bundle.js",
+    "test": "node -e \"require('fs').mkdirSync('build',{recursive:true})\" && node tests/test.cjs && node tests/checkphoto.cjs"
+  }
+}

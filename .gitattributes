@@ -1,0 +1,5 @@
+*.source binary
+*.spz binary
+*.glb binary
+*.ttf binary
+outputs/Visiter-les-Nympheas.html -diff
